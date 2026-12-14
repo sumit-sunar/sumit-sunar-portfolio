@@ -88,6 +88,7 @@ export default function Hero() {
               href={PROFILE.resumeUrl}
               target="_blank"
               rel="noreferrer"
+              aria-label="Open Sumit Sunar resume PDF in a new tab"
               className="inline-flex items-center gap-1.5 rounded-full border border-slate-300 px-3.5 py-1.5 text-xs font-semibold text-slate-700 transition hover:border-emerald-500 hover:text-emerald-600 dark:border-white/15 dark:text-slate-200 dark:hover:text-emerald-300"
             >
               <FileText size={14} className="text-emerald-500" />

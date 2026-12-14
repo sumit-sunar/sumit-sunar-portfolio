@@ -13,18 +13,29 @@
       content="Sumit Sunar, MERN Stack Developer, React.js Developer, Node.js Developer, Full Stack Developer Nepal, Pokhara Developer, MongoDB, Express, React, Redux Toolkit"
     />
     <meta name="author" content="Sumit Sunar" />
-    <meta name="robots" content="index, follow" />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <meta name="googlebot" content="index, follow" />
+    <meta name="theme-color" content="#090d16" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
     <link rel="canonical" href="https://sumit-sunar.com.np/" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="alternate" type="text/plain" title="LLMs Context" href="/llms.txt" />
 
     <!-- Open Graph -->
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content="profile" />
+    <meta property="profile:first_name" content="Sumit" />
+    <meta property="profile:last_name" content="Sunar" />
     <meta property="og:title" content="Sumit Sunar | MERN Stack Developer & React.js / Node.js Developer" />
     <meta
       property="og:description"
       content="Building full-stack MERN applications, Redux Toolkit storefronts, and responsive React interfaces with JWT authentication, RESTful APIs, and clean architecture."
     />
     <meta property="og:image" content="https://sumit-sunar.com.np/assets/img/sumit.webp" />
-    <meta property="og:image:alt" content="Sumit Sunar — React.js & MERN Stack Developer" />
+    <meta property="og:image:type" content="image/webp" />
+    <meta property="og:image:alt" content="Sumit Sunar — MERN Stack & React.js Developer" />
     <meta property="og:url" content="https://sumit-sunar.com.np/" />
     <meta property="og:site_name" content="Sumit Sunar Portfolio" />
     <meta property="og:locale" content="en_US" />
@@ -49,42 +60,122 @@
       rel="stylesheet"
     />
 
-    <!-- Structured Data -->
+    <!-- Structured Data (SEO + GEO Knowledge Graph) -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Sumit Sunar",
-        "jobTitle": "MERN Stack Developer | React.js & Node.js Developer",
-        "url": "https://sumit-sunar.com.np/",
-        "email": "mailto:sunarsumit011@gmail.com",
-        "image": "https://sumit-sunar.com.np/assets/img/sumit.webp",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Pokhara",
-          "addressCountry": "Nepal"
-        },
-        "alumniOf": {
-          "@type": "CollegeOrUniversity",
-          "name": "Informatics College Pokhara"
-        },
-        "sameAs": [
-          "https://github.com/sumit-sunar",
-          "https://linkedin.com/in/sumit-sunar-b461ba2b3"
-        ],
-        "knowsAbout": [
-          "React.js",
-          "Redux Toolkit",
-          "React Router v6",
-          "JavaScript (ES6+)",
-          "Node.js",
-          "Express.js",
-          "MongoDB",
-          "Mongoose",
-          "JWT Authentication",
-          "RESTful APIs",
-          "Tailwind CSS",
-          "Recharts"
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://sumit-sunar.com.np/#website",
+            "url": "https://sumit-sunar.com.np/",
+            "name": "Sumit Sunar Portfolio",
+            "description": "Portfolio of Sumit Sunar — MERN Stack Developer and React.js & Node.js Developer from Pokhara, Nepal.",
+            "inLanguage": "en",
+            "publisher": {
+              "@id": "https://sumit-sunar.com.np/#person"
+            }
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://sumit-sunar.com.np/#profilepage",
+            "url": "https://sumit-sunar.com.np/",
+            "name": "Sumit Sunar | MERN Stack Developer & React.js / Node.js Developer",
+            "isPartOf": {
+              "@id": "https://sumit-sunar.com.np/#website"
+            },
+            "mainEntity": {
+              "@id": "https://sumit-sunar.com.np/#person"
+            },
+            "dateModified": "2026-12-14"
+          },
+          {
+            "@type": "Person",
+            "@id": "https://sumit-sunar.com.np/#person",
+            "name": "Sumit Sunar",
+            "jobTitle": "MERN Stack Developer | React.js & Node.js Developer",
+            "description": "Second-year BSc (Hons) Computing student building full-stack MERN web applications, RESTful APIs, and responsive React interfaces. Seeking MERN Stack or React.js internship or junior developer roles.",
+            "url": "https://sumit-sunar.com.np/",
+            "email": "mailto:sunarsumit011@gmail.com",
+            "telephone": "+977-9702136105",
+            "image": "https://sumit-sunar.com.np/assets/img/sumit.webp",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Pokhara",
+              "addressCountry": "NP"
+            },
+            "alumniOf": [
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "Informatics College Pokhara"
+              },
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "London Metropolitan University"
+              }
+            ],
+            "hasCredential": {
+              "@type": "EducationalOccupationalCredential",
+              "name": "AWS Academy Graduate — Cloud Foundations",
+              "credentialCategory": "certificate",
+              "recognizedBy": {
+                "@type": "Organization",
+                "name": "Amazon Web Services (AWS)"
+              }
+            },
+            "knowsLanguage": ["Nepali", "Hindi", "English"],
+            "sameAs": [
+              "https://github.com/sumit-sunar",
+              "https://linkedin.com/in/sumit-sunar-b461ba2b3"
+            ],
+            "knowsAbout": [
+              "React.js",
+              "Redux Toolkit",
+              "React Router v6",
+              "JavaScript (ES6+)",
+              "Node.js",
+              "Express.js",
+              "MongoDB",
+              "Mongoose",
+              "SQL",
+              "SQLite",
+              "JWT Authentication",
+              "Role-Based Access Control (RBAC)",
+              "RESTful APIs",
+              "Tailwind CSS",
+              "Recharts"
+            ],
+            "workExample": [
+              {
+                "@type": "SoftwareSourceCode",
+                "name": "JobConnect — Full-Stack MERN Job Portal",
+                "description": "Solo full-stack MERN job portal with debounced search, pagination, RBAC, REST APIs, Mongoose text search indexing, JWT auth, and Axios 401 interceptors.",
+                "codeRepository": "https://github.com/sumit-sunar/jobconnect-mern",
+                "programmingLanguage": ["JavaScript", "React", "Node.js", "MongoDB"]
+              },
+              {
+                "@type": "SoftwareSourceCode",
+                "name": "Mini Product Store — E-Commerce Web Application",
+                "description": "E-commerce storefront built with Redux Toolkit (createAsyncThunk), React Router v6 dynamic product routes, URL-synced filtering, and memoized rendering.",
+                "codeRepository": "https://github.com/sumit-sunar/mini-product-store",
+                "programmingLanguage": ["JavaScript", "React", "CSS"]
+              },
+              {
+                "@type": "SoftwareSourceCode",
+                "name": "Admin Panel Dashboard — Analytics Web Interface",
+                "description": "Responsive analytics dashboard with React 19, Tailwind CSS, Recharts revenue visualizations, KPI summary cards, orders table, and persisted dark/light theme.",
+                "codeRepository": "https://github.com/sumit-sunar/admin-panal-dashboard-",
+                "programmingLanguage": ["JavaScript", "React", "Tailwind CSS"]
+              },
+              {
+                "@type": "SoftwareSourceCode",
+                "name": "Food Recipe App — Frontend Web Application",
+                "description": "Responsive recipe discovery web application integrating external REST APIs via async/await for dynamic meal ingredients and preparation steps.",
+                "codeRepository": "https://github.com/sumit-sunar/food-recipe.app",
+                "programmingLanguage": ["JavaScript", "React", "HTML", "CSS"]
+              }
+            ]
+          }
         ]
       }
     </script>
@@ -107,6 +198,37 @@
   </head>
   <body class="bg-slate-50 text-slate-900 dark:bg-[#090d16] dark:text-slate-100 antialiased selection:bg-emerald-500/20 selection:text-emerald-400">
     <div id="root"></div>
+    <noscript>
+      <main>
+        <h1>Sumit Sunar — MERN Stack Developer | React.js &amp; Node.js Developer</h1>
+        <p>
+          Second-year BSc (Hons) Computing student in Pokhara, Nepal (Informatics College Pokhara /
+          London Metropolitan University, UK) building full-stack MERN web applications, RESTful
+          APIs, and responsive React interfaces.
+        </p>
+        <p>
+          Resume: <a href="/Sumit-Sunar-Resume.pdf">Download Resume (PDF)</a> · Email:
+          <a href="mailto:sunarsumit011@gmail.com">sunarsumit011@gmail.com</a> · GitHub:
+          <a href="https://github.com/sumit-sunar">github.com/sumit-sunar</a> · LinkedIn:
+          <a href="https://linkedin.com/in/sumit-sunar-b461ba2b3">linkedin.com/in/sumit-sunar-b461ba2b3</a>
+        </p>
+        <h2>Projects</h2>
+        <ul>
+          <li>
+            <a href="https://github.com/sumit-sunar/jobconnect-mern">JobConnect — Full-Stack MERN Job Portal</a>
+          </li>
+          <li>
+            <a href="https://github.com/sumit-sunar/mini-product-store">Mini Product Store — E-Commerce Web Application</a>
+          </li>
+          <li>
+            <a href="https://github.com/sumit-sunar/admin-panal-dashboard-">Admin Panel Dashboard — Analytics Web Interface</a>
+          </li>
+          <li>
+            <a href="https://github.com/sumit-sunar/food-recipe.app">Food Recipe App — Frontend Web Application</a>
+          </li>
+        </ul>
+      </main>
+    </noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

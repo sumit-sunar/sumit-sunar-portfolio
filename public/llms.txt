@@ -1,0 +1,39 @@
+# Sumit Sunar
+
+> MERN Stack Developer | React.js & Node.js Developer based in Pokhara, Nepal. Second-year BSc (Hons) Computing student building full-stack MERN applications, RESTful APIs, and responsive React interfaces. Open to MERN Stack / React.js internships and junior developer roles.
+
+## Quick Facts
+- **Name:** Sumit Sunar
+- **Role:** MERN Stack Developer | React.js & Node.js Developer
+- **Location:** Pokhara, Nepal (Open to Remote & On-site roles)
+- **Email:** sunarsumit011@gmail.com
+- **Phone:** +977 9702136105
+- **Portfolio:** https://sumit-sunar.com.np/
+- **Resume PDF:** https://sumit-sunar.com.np/Sumit-Sunar-Resume.pdf
+- **GitHub:** https://github.com/sumit-sunar
+- **LinkedIn:** https://linkedin.com/in/sumit-sunar-b461ba2b3
+
+## Technical Skills
+- **Languages:** JavaScript (ES6+), SQL, HTML5, CSS3
+- **Frontend:** React.js, Redux Toolkit, React Router v6, Context API, React Hooks, Tailwind CSS, Recharts, Responsive Web Design
+- **Backend & APIs:** Node.js, Express.js, RESTful API Design, Middleware Architecture
+- **Databases & ODM:** MongoDB, Mongoose, SQLite
+- **Authentication & Security:** JWT, bcryptjs, Role-Based Access Control (RBAC), Helmet, CORS
+- **Tools & Cloud:** Git, GitHub, Postman, Thunder Client, Axios, Vite, Nodemon, dotenv, AWS Cloud Foundations
+
+## Projects
+- **JobConnect — Full-Stack MERN Job Portal** (https://github.com/sumit-sunar/jobconnect-mern)
+  Solo full-stack MERN application (React 18, Vite, React Router v6, Tailwind CSS, Node.js, Express.js, MongoDB, Mongoose, JWT) featuring debounced search, pagination, RBAC, REST APIs (`/api/auth`, `/api/jobs`, `/api/applications`), Mongoose text indexing and compound uniqueness constraints, Helmet/CORS hardening, and Axios 401 token recovery.
+- **Mini Product Store — E-Commerce Web Application** (https://github.com/sumit-sunar/mini-product-store)
+  Solo React e-commerce storefront (React.js, Redux Toolkit, React Router v6, JavaScript ES6+, REST APIs, CSS3) using `createAsyncThunk` with Fake Store API + local fallback data, skeleton loaders, `/products/:id` dynamic routes, `useSearchParams` filtering, and memoized rendering (`React.memo`, `useMemo`, `useCallback`).
+- **Admin Panel Dashboard — Analytics Web Interface** (https://github.com/sumit-sunar/admin-panal-dashboard-)
+  Responsive analytics dashboard (React 19, Vite, Tailwind CSS, Recharts, Lucide React) with KPI summary cards, interactive Recharts revenue/sales charts, orders table, activity feed, collapsible sidebar, and `localStorage`-persisted light/dark theme.
+- **Food Recipe App — Frontend Web Application** (https://github.com/sumit-sunar/food-recipe.app)
+  Responsive recipe discovery app (React.js, JavaScript ES6+, REST APIs, HTML5, CSS3) integrating external REST APIs via `async/await` to dynamically render ingredients and preparation instructions.
+
+## Education & Certifications
+- **BSc (Hons) Computing** (2025 — Expected 2028) — Informatics College Pokhara, awarded by London Metropolitan University, UK
+- **AWS Academy Graduate — Cloud Foundations** — Amazon Web Services (AWS) / Credly
+
+## Languages
+- Nepali (Native), Hindi (Fluent), English (Intermediate)
