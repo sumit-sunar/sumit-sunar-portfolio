@@ -1,736 +1,108 @@
 ﻿<!doctype html>
-<html lang="en">
+<html lang="en" class="dark scroll-smooth">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Sumit Sunar | Front-End Developer in Nepal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sumit Sunar | React.js Developer &amp; MERN Stack Intern</title>
     <meta
       name="description"
-      content="Sumit Sunar is a front-end developer in Nepal building responsive, accessible web experiences with React, JavaScript, TypeScript, HTML, and CSS."
+      content="Portfolio of Sumit Sunar — Second-year BSc (Hons) Computing student and React.js / MERN Stack Developer from Pokhara, Nepal. Experienced in React, Node.js, Express, MongoDB, JWT auth, and RESTful APIs."
+    />
+    <meta
+      name="keywords"
+      content="Sumit Sunar, React.js Developer, MERN Stack Intern, Full Stack Developer Nepal, Pokhara Developer, MongoDB, Express, React, Node.js"
     />
     <meta name="author" content="Sumit Sunar" />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://sumit-sunar.com.np/" />
+
+    <!-- Open Graph -->
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Sumit Sunar | Front-End Developer in Nepal" />
+    <meta property="og:title" content="Sumit Sunar | React.js Developer & MERN Stack Intern" />
     <meta
       property="og:description"
-      content="Front-end developer in Nepal creating responsive, user-focused web applications with React, JavaScript, TypeScript, HTML, and CSS."
+      content="Building full-stack MERN applications and responsive React interfaces with JWT authentication, RESTful APIs, and clean architecture."
     />
-    <meta
-      property="og:image"
-      content="https://sumit-sunar.com.np/assets/img/sumit.webp"
-    />
-    <meta property="og:image:width" content="479" />
-    <meta property="og:image:height" content="467" />
-    <meta property="og:image:alt" content="Sumit Sunar, front-end developer from Nepal" />
+    <meta property="og:image" content="https://sumit-sunar.com.np/assets/img/sumit.webp" />
+    <meta property="og:image:alt" content="Sumit Sunar — React.js & MERN Stack Developer" />
     <meta property="og:url" content="https://sumit-sunar.com.np/" />
     <meta property="og:site_name" content="Sumit Sunar Portfolio" />
     <meta property="og:locale" content="en_US" />
 
+    <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Sumit Sunar | Front-End Developer in Nepal" />
+    <meta name="twitter:title" content="Sumit Sunar | React.js Developer & MERN Stack Intern" />
     <meta
       name="twitter:description"
-      content="Front-end developer in Nepal creating responsive, user-focused web applications with React, JavaScript, TypeScript, HTML, and CSS."
+      content="React.js & MERN Stack Developer from Pokhara, Nepal. Available for Remote & On-site Internships."
     />
-    <meta
-      name="twitter:image"
-      content="https://sumit-sunar.com.np/assets/img/sumit.webp"
-    />
-    <meta name="twitter:site" content="@sumitsunar" />
-    <meta name="twitter:creator" content="@sumitsunar" />
+    <meta name="twitter:image" content="https://sumit-sunar.com.np/assets/img/sumit.webp" />
 
-    <link rel="icon" href="assets/img/sumit.webp" type="image/webp" />
+    <link rel="icon" href="/assets/img/sumit.webp" type="image/webp" />
 
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
-
     <link
-      rel="preload"
-      as="style"
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
-    />
-    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
     />
 
-    <link rel="stylesheet" href="assets/css/styles.css" />
-
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css"
-    />
-
+    <!-- Structured Data -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@graph": [
-          {
-            "@type": "WebSite",
-            "@id": "https://sumit-sunar.com.np/#website",
-            "url": "https://sumit-sunar.com.np/",
-            "name": "Sumit Sunar Portfolio",
-            "description": "Front-end developer portfolio showcasing projects, skills, and contact information for Sumit Sunar in Nepal.",
-            "inLanguage": "en"
-          },
-          {
-            "@type": "WebPage",
-            "@id": "https://sumit-sunar.com.np/#webpage",
-            "url": "https://sumit-sunar.com.np/",
-            "name": "Sumit Sunar | Front-End Developer in Nepal",
-            "isPartOf": { "@id": "https://sumit-sunar.com.np/#website" },
-            "description": "Portfolio website for Sumit Sunar, a front-end developer in Nepal specializing in React, JavaScript, TypeScript, HTML, and CSS.",
-            "inLanguage": "en",
-            "about": { "@id": "https://sumit-sunar.com.np/#person" }
-          },
-          {
-            "@type": "Person",
-            "@id": "https://sumit-sunar.com.np/#person",
-            "name": "Sumit Sunar",
-            "jobTitle": "Front-End Developer",
-            "url": "https://sumit-sunar.com.np/",
-            "image": "https://sumit-sunar.com.np/assets/img/sumit.webp",
-            "description": "Front-end developer specializing in React, JavaScript, TypeScript, Tailwind CSS, HTML, and CSS. Based in Nepal and focused on responsive, accessible web experiences.",
-            "sameAs": [
-              "https://www.linkedin.com/in/sumit-sunar-b461ba2b3/",
-              "https://www.instagram.com/sumitsunarsunar/",
-              "https://github.com/sumit-sunar",
-              "https://www.facebook.com/sumitsunar.sunar"
-            ],
-            "knowsAbout": [
-              "React",
-              "JavaScript",
-              "TypeScript",
-              "Tailwind CSS",
-              "HTML5",
-              "CSS3",
-              "Front-End Development",
-              "Web Development",
-              "Responsive Web Design"
-            ],
-            "homeLocation": {
-              "@type": "Country",
-              "name": "Nepal"
-            }
-          }
+        "@type": "Person",
+        "name": "Sumit Sunar",
+        "jobTitle": "React.js Developer | MERN Stack Intern",
+        "url": "https://sumit-sunar.com.np/",
+        "email": "mailto:sunarsumit011@gmail.com",
+        "image": "https://sumit-sunar.com.np/assets/img/sumit.webp",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Pokhara",
+          "addressCountry": "Nepal"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Informatics College Pokhara"
+        },
+        "sameAs": [
+          "https://github.com/sumit-sunar",
+          "https://linkedin.com/in/sumit-sunar-b461ba2b3"
+        ],
+        "knowsAbout": [
+          "React.js",
+          "JavaScript (ES6+)",
+          "Node.js",
+          "Express.js",
+          "MongoDB",
+          "Mongoose",
+          "JWT Authentication",
+          "RESTful APIs",
+          "Tailwind CSS"
         ]
       }
     </script>
+
+    <!-- Prevent theme FOUC (dark mode first) -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('portfolio-theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
   </head>
-
-  <body>
-    <header class="l-header">
-      <nav class="nav bd-grid" aria-label="Primary">
-        <a href="#home" class="nav__logo">Sumit Sunar</a>
-
-        <div class="nav__menu" id="nav-menu">
-          <ul class="nav__list">
-            <li class="nav__item">
-              <a href="#home" class="nav__link active-link">Home</a>
-            </li>
-            <li class="nav__item">
-              <a href="#about" class="nav__link">About</a>
-            </li>
-            <li class="nav__item">
-              <a href="#skills" class="nav__link">Skills</a>
-            </li>
-            <li class="nav__item">
-              <a href="#projects" class="nav__link">Projects</a>
-            </li>
-            <li class="nav__item">
-              <a href="#contact" class="nav__link">Contact</a>
-            </li>
-
-            <li class="nav__item dark-mode-item">
-              <button
-                type="button"
-                class="nav__link dark__mode"
-                id="dark-mode"
-                aria-pressed="false"
-                aria-label="Toggle dark mode"
-              >
-                <i class="bx bxs-moon" aria-hidden="true"></i>
-              </button>
-            </li>
-          </ul>
-        </div>
-
-        <button
-          type="button"
-          class="nav__toggle"
-          id="nav-toggle"
-          aria-expanded="false"
-          aria-controls="nav-menu"
-          aria-label="Open menu"
-        >
-          <i class="bx bx-menu" aria-hidden="true"></i>
-        </button>
-      </nav>
-    </header>
-
-    <main class="l-main" id="main-content">
-      <section class="home bd-grid" id="home" aria-label="Introduction">
-        <div class="home__data">
-          <h1 class="home__title">
-            <span id="hero-typed">
-              <span class="sr-only"
-                >Hi, I'm Sumit, Front-End Developer</span
-              > </span
-            ><span class="hero-cursor" aria-hidden="true"></span>
-          </h1>
-
-          <nav class="home__social" aria-label="Social media links">
-            <a
-              href="https://www.linkedin.com/in/sumit-sunar-b461ba2b3/"
-              class="home__social-icon"
-              target="_blank"
-              rel="noreferrer noopener"
-              aria-label="Sumit Sunar on LinkedIn (opens in new tab)"
-            >
-              <i class="bx bxl-linkedin" aria-hidden="true"></i>
-            </a>
-            <a
-              href="https://www.instagram.com/sumitsunarsunar/"
-              class="home__social-icon"
-              target="_blank"
-              rel="noreferrer noopener"
-              aria-label="Sumit Sunar on Instagram (opens in new tab)"
-            >
-              <i class="bx bxl-instagram" aria-hidden="true"></i>
-            </a>
-            <a
-              href="https://github.com/sumit-sunar"
-              class="home__social-icon"
-              target="_blank"
-              rel="noreferrer noopener"
-              aria-label="Sumit Sunar on GitHub (opens in new tab)"
-            >
-              <i class="bx bxl-github" aria-hidden="true"></i>
-            </a>
-          </nav>
-
-          <a href="#contact" class="button">Contact me</a>
-        </div>
-
-        <div class="home__img">
-          <svg
-            class="home__blob"
-            viewBox="0 0 479 467"
-            xmlns="http://www.w3.org/2000/svg"
-            aria-hidden="true"
-            focusable="false"
-          >
-            <defs>
-              <mask id="blob-mask" mask-type="alpha">
-                <path
-                  d="M9.19024 145.964C34.0253 76.5814 114.865 54.7299 184.111 29.4823C245.804 6.98884 311.86 -14.9503 370.735 14.143C431.207 44.026 467.948 107.508 477.191 174.311C485.897 237.229 454.931 294.377 416.506 344.954C373.74 401.245 326.068 462.801 255.442 466.189C179.416 469.835 111.552 422.137 65.1576 361.805C17.4835 299.81 -17.1617 219.583 9.19024 145.964Z"
-                />
-              </mask>
-            </defs>
-            <g mask="url(#blob-mask)">
-              <path
-                d="M9.19024 145.964C34.0253 76.5814 114.865 54.7299 184.111 29.4823C245.804 6.98884 311.86 -14.9503 370.735 14.143C431.207 44.026 467.948 107.508 477.191 174.311C485.897 237.229 454.931 294.377 416.506 344.954C373.74 401.245 326.068 462.801 255.442 466.189C179.416 469.835 111.552 422.137 65.1576 361.805C17.4835 299.81 -17.1617 219.583 9.19024 145.964Z"
-              />
-              <image
-                class="home__blob-img"
-                x="0"
-                y="0"
-                width="479"
-                height="467"
-                preserveAspectRatio="xMidYMid slice"
-                href="assets/img/sumit.webp"
-              />
-            </g>
-          </svg>
-        </div>
-      </section>
-
-      <section class="about section" id="about" aria-labelledby="about-heading">
-        <h2 class="section-title" id="about-heading">About</h2>
-
-        <div class="about__container bd-grid">
-          <div class="about__img">
-            <img
-              src="assets/img/sumit.webp"
-              alt="Portrait of Sumit Sunar, front-end developer"
-              width="300"
-              height="300"
-              loading="lazy"
-              decoding="async"
-            />
-          </div>
-
-          <article>
-            <h3 class="about__subtitle">I'm Sumit</h3>
-            <p class="about__text">
-              Hi, I'm Sumit. I build responsive and interactive web applications
-              with React, JavaScript, TypeScript, Tailwind CSS, HTML, and CSS.
-              Passionate about clean UI design, problem-solving, and creating
-              seamless user experiences.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section
-        class="skills section"
-        id="skills"
-        aria-labelledby="skills-heading"
-      >
-        <h2 class="section-title" id="skills-heading">Skills</h2>
-
-        <div class="skills__container bd-grid">
-          <div>
-            <h3 class="skills__subtitle">Professional Skills</h3>
-            <p class="skills__text">
-              Skilled in building responsive and user-friendly web interfaces
-              with clean code. Continuously learning and improving to create
-              better web experiences.
-            </p>
-
-            <ul class="skills__list">
-              <li class="skills__data">
-                <div class="skills__names">
-                  <img
-                    src="assets/img/react.svg"
-                    alt=""
-                    class="skills__icon"
-                    width="32"
-                    height="32"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                  <span class="skills__name">React JS</span>
-                </div>
-                <div
-                  class="skills__bar skills__react"
-                  role="progressbar"
-                  aria-label="React JS proficiency"
-                  aria-valuenow="70"
-                  aria-valuemin="0"
-                  aria-valuemax="100"
-                ></div>
-                <span class="skills__percentage">70%</span>
-              </li>
-
-              <li class="skills__data">
-                <div class="skills__names">
-                  <img
-                    src="assets/img/tailwind.svg"
-                    alt=""
-                    class="skills__icon"
-                    width="32"
-                    height="32"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                  <span class="skills__name">Tailwind CSS</span>
-                </div>
-                <div
-                  class="skills__bar skills__tailwind"
-                  role="progressbar"
-                  aria-label="Tailwind CSS proficiency"
-                  aria-valuenow="80"
-                  aria-valuemin="0"
-                  aria-valuemax="100"
-                ></div>
-                <span class="skills__percentage">80%</span>
-              </li>
-
-              <li class="skills__data">
-                <div class="skills__names">
-                  <i class="bx bxl-html5 skills__icon" aria-hidden="true"></i>
-                  <span class="skills__name">HTML5</span>
-                </div>
-                <div
-                  class="skills__bar skills__html"
-                  role="progressbar"
-                  aria-label="HTML5 proficiency"
-                  aria-valuenow="95"
-                  aria-valuemin="0"
-                  aria-valuemax="100"
-                ></div>
-                <span class="skills__percentage">95%</span>
-              </li>
-
-              <li class="skills__data">
-                <div class="skills__names">
-                  <i class="bx bxl-css3 skills__icon" aria-hidden="true"></i>
-                  <span class="skills__name">CSS3</span>
-                </div>
-                <div
-                  class="skills__bar skills__css"
-                  role="progressbar"
-                  aria-label="CSS3 proficiency"
-                  aria-valuenow="85"
-                  aria-valuemin="0"
-                  aria-valuemax="100"
-                ></div>
-                <span class="skills__percentage">85%</span>
-              </li>
-
-              <li class="skills__data">
-                <div class="skills__names">
-                  <i
-                    class="bx bxl-javascript skills__icon"
-                    aria-hidden="true"
-                  ></i>
-                  <span class="skills__name">JavaScript</span>
-                </div>
-                <div
-                  class="skills__bar skills__js"
-                  role="progressbar"
-                  aria-label="JavaScript proficiency"
-                  aria-valuenow="65"
-                  aria-valuemin="0"
-                  aria-valuemax="100"
-                ></div>
-                <span class="skills__percentage">65%</span>
-              </li>
-
-              <li class="skills__data">
-                <div class="skills__names">
-                  <img
-                    src="assets/img/typescript-new.svg"
-                    alt=""
-                    class="skills__icon skills__icon--ts"
-                    width="32"
-                    height="32"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                  <span class="skills__name">TypeScript</span>
-                </div>
-                <div
-                  class="skills__bar skills__ts"
-                  role="progressbar"
-                  aria-label="TypeScript proficiency"
-                  aria-valuenow="75"
-                  aria-valuemin="0"
-                  aria-valuemax="100"
-                ></div>
-                <span class="skills__percentage">75%</span>
-              </li>
-
-              <li class="skills__data">
-                <div class="skills__names">
-                  <i class="bx bxs-paint skills__icon" aria-hidden="true"></i>
-                  <span class="skills__name">UX/UI</span>
-                </div>
-                <div
-                  class="skills__bar skills__ux"
-                  role="progressbar"
-                  aria-label="UX/UI proficiency"
-                  aria-valuenow="85"
-                  aria-valuemin="0"
-                  aria-valuemax="100"
-                ></div>
-                <span class="skills__percentage">85%</span>
-              </li>
-
-              <li class="skills__data">
-                <div class="skills__names">
-                  <i class="bx bxl-git skills__icon" aria-hidden="true"></i>
-                  <span class="skills__name">Git</span>
-                </div>
-                <div
-                  class="skills__bar skills__git"
-                  role="progressbar"
-                  aria-label="Git proficiency"
-                  aria-valuenow="80"
-                  aria-valuemin="0"
-                  aria-valuemax="100"
-                ></div>
-                <span class="skills__percentage">80%</span>
-              </li>
-
-              <li class="skills__data">
-                <div class="skills__names">
-                  <i class="bx bxl-github skills__icon" aria-hidden="true"></i>
-                  <span class="skills__name">GitHub</span>
-                </div>
-                <div
-                  class="skills__bar skills__github"
-                  role="progressbar"
-                  aria-label="GitHub proficiency"
-                  aria-valuenow="80"
-                  aria-valuemin="0"
-                  aria-valuemax="100"
-                ></div>
-                <span class="skills__percentage">80%</span>
-              </li>
-
-              <li class="skills__data">
-                <div class="skills__names">
-                  <img
-                    src="assets/img/mysql.svg"
-                    alt=""
-                    class="skills__icon"
-                    width="32"
-                    height="32"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                  <span class="skills__name">MySQL</span>
-                </div>
-                <div
-                  class="skills__bar skills__mysql"
-                  role="progressbar"
-                  aria-label="MySQL proficiency"
-                  aria-valuenow="70"
-                  aria-valuemin="0"
-                  aria-valuemax="100"
-                ></div>
-                <span class="skills__percentage">70%</span>
-              </li>
-
-              <li class="skills__data">
-                <div class="skills__names">
-                  <i
-                    class="bx bxs-network-chart skills__icon"
-                    aria-hidden="true"
-                  ></i>
-                  <span class="skills__name">Networking (basics)</span>
-                </div>
-                <div
-                  class="skills__bar skills__networking"
-                  role="progressbar"
-                  aria-label="Networking proficiency"
-                  aria-valuenow="60"
-                  aria-valuemin="0"
-                  aria-valuemax="100"
-                ></div>
-                <span class="skills__percentage">60%</span>
-              </li>
-            </ul>
-          </div>
-
-          <div>
-            <img
-              src="assets/img/work3.jpg"
-              alt="Developer working at a desk with code on screen"
-              class="skills__img"
-              width="500"
-              height="500"
-              loading="lazy"
-              decoding="async"
-            />
-          </div>
-        </div>
-      </section>
-
-      <section
-        class="projects section"
-        id="projects"
-        aria-labelledby="projects-heading"
-      >
-        <h2 class="section-title" id="projects-heading">Projects</h2>
-
-        <div class="projects__container bd-grid">
-          <article class="project__item">
-            <h3 class="project__title">Admin Dashboard</h3>
-            <p class="project__description">
-              A responsive Admin Dashboard panel built with React and Tailwind
-              CSS. Includes interactive charts, role-based views, user
-              management (CRUD), and real-time data widgets — designed for
-              production-ready admin flows.
-            </p>
-          </article>
-
-          <article class="project__item">
-            <h3 class="project__title">Netflix Clone</h3>
-            <p class="project__description">
-              A fully responsive Netflix clone built with HTML, CSS, and
-              JavaScript. Features dynamic content display, search
-              functionality, and a modern UI similar to the original interface.
-            </p>
-          </article>
-
-          <article class="project__item">
-            <h3 class="project__title">Currency Converter</h3>
-            <p class="project__description">
-              A real-time currency converter that fetches live exchange rates
-              and instantly displays conversions between multiple currencies.
-              Built with HTML, CSS, and JavaScript.
-            </p>
-          </article>
-
-          <article class="project__item">
-            <h3 class="project__title">Myntra Clone</h3>
-            <p class="project__description">
-              An e-commerce platform clone with product listings, filtering
-              options, and a full add-to-cart flow. Built with HTML, CSS, and
-              vanilla JavaScript.
-            </p>
-          </article>
-
-          <article class="project__item">
-            <h3 class="project__title">Amazon Clone</h3>
-            <p class="project__description">
-              A comprehensive Amazon clone with a product catalogue, search, and
-              shopping cart management. Developed to replicate core e-commerce
-              functionality using HTML, CSS, and JavaScript.
-            </p>
-          </article>
-
-          <article class="project__item">
-            <h3 class="project__title">Weather App</h3>
-            <p class="project__description">
-              A weather application that fetches real-time data from a public
-              API and shows temperature, conditions, and forecasts.
-            </p>
-          </article>
-
-          <article class="project__item projects__github-card">
-            <div class="projects__github-icon">
-              <i class="bx bxl-github" aria-hidden="true"></i>
-            </div>
-            <h3 class="project__title">More on GitHub</h3>
-            <p class="project__description">
-              All projects are built with HTML, CSS, and JavaScript. View the
-              complete source code and more projects on my GitHub profile.
-            </p>
-            <a
-              href="https://github.com/sumit-sunar"
-              target="_blank"
-              rel="noreferrer noopener"
-              class="button projects__github-btn"
-              >View GitHub <span class="sr-only">(opens in new tab)</span></a
-            >
-          </article>
-        </div>
-      </section>
-
-      <section
-        class="contact section"
-        id="contact"
-        aria-labelledby="contact-heading"
-      >
-        <h2 class="section-title" id="contact-heading">Contact</h2>
-
-        <div class="contact__container bd-grid">
-          <form
-            class="contact__form"
-            id="contact-form"
-            novalidate
-            aria-describedby="contact-notice"
-          >
-            <div class="contact__field">
-              <label for="contact-name" class="sr-only">Name</label>
-              <input
-                type="text"
-                id="contact-name"
-                name="name"
-                placeholder="Name"
-                class="contact__input"
-                required
-                autocomplete="name"
-                aria-required="true"
-              />
-            </div>
-
-            <div class="contact__field">
-              <label for="contact-email" class="sr-only">Email</label>
-              <input
-                type="email"
-                id="contact-email"
-                name="email"
-                placeholder="Email"
-                class="contact__input"
-                required
-                autocomplete="email"
-                aria-required="true"
-              />
-            </div>
-
-            <div class="contact__field">
-              <label for="contact-message" class="sr-only">Message</label>
-              <textarea
-                id="contact-message"
-                name="message"
-                rows="10"
-                placeholder="Message"
-                class="contact__input"
-                required
-                aria-required="true"
-              ></textarea>
-            </div>
-
-            <p class="contact__notice" id="contact-notice">
-              <i class="bx bx-info-circle" aria-hidden="true"></i>
-              This opens your default mail app — an email client must be
-              configured to send.
-            </p>
-
-            <p
-              class="contact__error"
-              id="contact-error"
-              role="alert"
-              aria-live="assertive"
-            ></p>
-
-            <p
-              class="contact__success"
-              id="contact-success"
-              role="status"
-              aria-live="polite"
-            ></p>
-
-            <button type="submit" class="contact__button button">
-              <i class="bx bx-send contact__btn-icon" aria-hidden="true"></i>
-              Send Message
-            </button>
-          </form>
-        </div>
-      </section>
-    </main>
-
-    <footer class="footer">
-      <p class="footer__title">Sumit Sunar</p>
-
-      <nav class="footer__social" aria-label="Footer social media links">
-        <a
-          href="https://www.facebook.com/sumitsunar.sunar"
-          class="footer__icon"
-          aria-label="Sumit Sunar on Facebook (opens in new tab)"
-          target="_blank"
-          rel="noreferrer noopener"
-        >
-          <i class="bx bxl-facebook" aria-hidden="true"></i>
-        </a>
-        <a
-          href="https://www.instagram.com/sumitsunarsunar/"
-          class="footer__icon"
-          aria-label="Sumit Sunar on Instagram (opens in new tab)"
-          target="_blank"
-          rel="noreferrer noopener"
-        >
-          <i class="bx bxl-instagram" aria-hidden="true"></i>
-        </a>
-        <a
-          href="https://github.com/sumit-sunar"
-          class="footer__icon"
-          aria-label="Sumit Sunar on GitHub (opens in new tab)"
-          target="_blank"
-          rel="noreferrer noopener"
-        >
-          <i class="bx bxl-github" aria-hidden="true"></i>
-        </a>
-      </nav>
-
-      <p class="footer__copy">
-        &copy; <span id="footer-year">2026</span> Sumit Sunar. All rights
-        reserved.
-      </p>
-    </footer>
-
-    <script
-      src="https://cdn.jsdelivr.net/npm/scrollreveal@4.2.0/dist/scrollreveal.min.js"
-      defer
-    ></script>
-    <script src="assets/js/main.js" defer></script>
+  <body class="bg-slate-50 text-slate-900 dark:bg-[#090d16] dark:text-slate-100 antialiased selection:bg-emerald-500/20 selection:text-emerald-400">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
