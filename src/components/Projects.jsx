@@ -54,7 +54,7 @@ export default function Projects() {
               {project.stack.map((item) => (
                 <span
                   key={item}
-                  className="rounded-md bg-slate-100 px-2.5 py-1 text-xs text-slate-600 dark:bg-white/[0.06] dark:text-slate-400"
+                  className="rounded-md bg-slate-100 px-2.5 py-1 text-xs text-slate-600 dark:bg-white/6 dark:text-slate-400"
                 >
                   {item}
                 </span>

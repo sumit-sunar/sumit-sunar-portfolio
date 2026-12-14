@@ -11,7 +11,7 @@ export default function Skills() {
   return (
     <section
       id="skills"
-      className="border-y border-slate-200 bg-slate-100/70 dark:border-white/5 dark:bg-white/[0.02]"
+      className="border-y border-slate-200 bg-slate-100/70 dark:border-white/5 dark:bg-white/2"
     >
       <div className="mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-24">
         <SectionHeading
@@ -52,7 +52,7 @@ export default function Skills() {
                 {group.items.map((skill) => (
                   <span
                     key={skill}
-                    className="rounded-lg bg-slate-100 px-3 py-1.5 text-sm text-slate-700 dark:bg-white/[0.06] dark:text-slate-300"
+                    className="rounded-lg bg-slate-100 px-3 py-1.5 text-sm text-slate-700 dark:bg-white/6 dark:text-slate-300"
                   >
                     {skill}
                   </span>

@@ -7,7 +7,7 @@ export default function Contact() {
       id="contact"
       className="mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-24"
     >
-      <div className="overflow-hidden rounded-3xl border border-emerald-500/20 bg-gradient-to-br from-emerald-500/10 via-white to-cyan-500/10 p-7 dark:via-[#0d1421] sm:p-12">
+      <div className="overflow-hidden rounded-3xl border border-emerald-500/20 bg-linear-to-br from-emerald-500/10 via-white to-cyan-500/10 p-7 dark:via-[#0d1421] sm:p-12">
         <div className="grid items-center gap-8 md:grid-cols-[1fr_auto]">
           <div>
             <p className="mb-3 font-mono text-xs font-semibold uppercase tracking-[0.2em] text-emerald-600 dark:text-emerald-400">

@@ -33,7 +33,7 @@ export default function Hero() {
           </p>
           <h1 className="text-5xl font-extrabold tracking-tight text-slate-950 dark:text-white sm:text-6xl lg:text-7xl">
             Sumit
-            <span className="block bg-gradient-to-r from-emerald-500 to-cyan-500 bg-clip-text text-transparent">
+            <span className="block bg-linear-to-r from-emerald-500 to-cyan-500 bg-clip-text text-transparent">
               Sunar.
             </span>
           </h1>

@@ -6,7 +6,7 @@ export default function Education() {
   return (
     <section
       id="education"
-      className="border-y border-slate-200 bg-slate-100/70 dark:border-white/5 dark:bg-white/[0.02]"
+      className="border-y border-slate-200 bg-slate-100/70 dark:border-white/5 dark:bg-white/2"
     >
       <div className="mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-24">
         <SectionHeading
@@ -42,7 +42,7 @@ export default function Education() {
                 {item.tags.map((tag) => (
                   <span
                     key={tag}
-                    className="rounded-md bg-slate-100 px-2.5 py-1 text-xs text-slate-600 dark:bg-white/[0.06] dark:text-slate-400"
+                    className="rounded-md bg-slate-100 px-2.5 py-1 text-xs text-slate-600 dark:bg-white/6 dark:text-slate-400"
                   >
                     {tag}
                   </span>

@@ -23,7 +23,7 @@ export default function About() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ delay: index * 0.08 }}
-            className="rounded-2xl border border-slate-200 bg-white p-6 dark:border-white/10 dark:bg-white/[0.03]"
+            className="rounded-2xl border border-slate-200 bg-white p-6 dark:border-white/10 dark:bg-white/3"
           >
             <span className="mb-5 inline-flex rounded-xl bg-emerald-500/10 p-3 text-emerald-600 dark:text-emerald-400">
               <Code2 size={20} />
