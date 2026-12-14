@@ -1,7 +1,7 @@
-import { motion } from 'framer-motion';
-import { ArrowRight, ArrowUpRight, Github } from 'lucide-react';
-import { PROJECTS } from '../data/portfolioData.js';
-import SectionHeading from './SectionHeading.jsx';
+import { motion } from "framer-motion";
+import { ArrowRight, ArrowUpRight, Github } from "lucide-react";
+import { PROJECTS } from "../data/portfolioData.js";
+import SectionHeading from "./SectionHeading.jsx";
 
 export default function Projects() {
   return (
@@ -24,8 +24,8 @@ export default function Projects() {
             transition={{ delay: index * 0.06 }}
             className={`rounded-2xl border bg-white p-6 dark:bg-[#0d1421] sm:p-8 ${
               project.featured
-                ? 'border-emerald-500/30'
-                : 'border-slate-200 dark:border-white/10'
+                ? "border-emerald-500/30"
+                : "border-slate-200 dark:border-white/10"
             }`}
           >
             <div className="flex flex-wrap items-start justify-between gap-4">
@@ -84,7 +84,7 @@ export default function Projects() {
                   {project.architecture.flow.map((step) => (
                     <div
                       key={step.layer}
-                      className="rounded-xl bg-slate-50 p-4 dark:bg-white/[0.04]"
+                      className="rounded-xl bg-slate-50 p-4 dark:bg-white/4"
                     >
                       <h4 className="font-semibold text-slate-800 dark:text-slate-200">
                         {step.layer}

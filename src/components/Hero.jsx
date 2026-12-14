@@ -1,5 +1,5 @@
-import { useState } from 'react';
-import { motion } from 'framer-motion';
+import { useState } from "react";
+import { motion } from "framer-motion";
 import {
   ArrowDownRight,
   ArrowUpRight,
@@ -9,14 +9,17 @@ import {
   Linkedin,
   Mail,
   MapPin,
-} from 'lucide-react';
-import { HERO_CODE_TABS, PROFILE } from '../data/portfolioData.js';
+} from "lucide-react";
+import { HERO_CODE_TABS, PROFILE } from "../data/portfolioData.js";
 
 export default function Hero() {
   const [activeTab, setActiveTab] = useState(HERO_CODE_TABS[0]);
 
   return (
-    <section id="home" className="relative isolate overflow-hidden bg-grid-pattern">
+    <section
+      id="home"
+      className="relative isolate overflow-hidden bg-grid-pattern"
+    >
       <div className="pointer-events-none absolute -right-36 -top-32 -z-10 h-96 w-96 rounded-full bg-emerald-500/10 blur-3xl" />
       <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 pt-8 pb-16 sm:px-8 sm:pt-12 sm:pb-20 lg:min-h-[calc(100vh-4.25rem)] lg:grid-cols-[1.05fr_0.95fr] lg:gap-14 lg:pt-10 lg:pb-16">
         <motion.div
@@ -45,7 +48,8 @@ export default function Hero() {
           </p>
           <div className="mt-6 flex items-center gap-2 text-sm text-slate-500 dark:text-slate-400">
             <MapPin size={16} className="text-emerald-500" />
-            {PROFILE.location} <span aria-hidden="true">·</span> {PROFILE.locationNote}
+            {PROFILE.location} <span aria-hidden="true">·</span>{" "}
+            {PROFILE.locationNote}
           </div>
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <a
@@ -121,15 +125,15 @@ export default function Hero() {
                 aria-pressed={activeTab.id === tab.id}
                 className={`whitespace-nowrap rounded-t-lg px-3 py-2 font-mono text-xs ${
                   activeTab.id === tab.id
-                    ? 'bg-slate-100 text-emerald-700 dark:bg-white/5 dark:text-emerald-300'
-                    : 'text-slate-500 hover:text-slate-800 dark:text-slate-500 dark:hover:text-slate-200'
+                    ? "bg-slate-100 text-emerald-700 dark:bg-white/5 dark:text-emerald-300"
+                    : "text-slate-500 hover:text-slate-800 dark:text-slate-500 dark:hover:text-slate-200"
                 }`}
               >
                 {tab.label}
               </button>
             ))}
           </div>
-          <pre className="h-[27rem] overflow-y-auto overflow-x-hidden whitespace-pre-wrap break-words p-4 font-mono text-xs leading-[1.6] text-slate-700 dark:text-slate-300 sm:h-[31.5rem] sm:p-5">
+          <pre className="h-[clamp(18rem,50vh,27rem)] overflow-y-auto overflow-x-hidden whitespace-pre-wrap wrap-break-word p-4 font-mono text-xs leading-[1.6] text-slate-700 dark:text-slate-300 sm:h-126 sm:p-5">
             <code>{activeTab.code}</code>
           </pre>
         </motion.div>
