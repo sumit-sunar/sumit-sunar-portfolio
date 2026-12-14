@@ -9,13 +9,13 @@ import SectionHeading from './SectionHeading.jsx';
 
 export default function About() {
   return (
-    <section id="about" className="mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-24">
+    <section id="about" className="mx-auto max-w-7xl px-4 py-14 sm:px-8 sm:py-24">
       <SectionHeading
         eyebrow="A little about me"
         title="Building useful things for the web."
         description={PROFILE.summary}
       />
-      <div className="grid gap-5 md:grid-cols-3">
+      <div className="grid gap-4 sm:gap-5 md:grid-cols-2 lg:grid-cols-3">
         {ENGINEERING_MINDSET.map((item, index) => (
           <motion.article
             key={item.title}
@@ -23,7 +23,11 @@ export default function About() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ delay: index * 0.08 }}
-            className="rounded-2xl border border-slate-200 bg-white p-6 dark:border-white/10 dark:bg-white/3"
+            className={`rounded-2xl border border-slate-200 bg-white p-5 dark:border-white/10 dark:bg-white/3 sm:p-6 ${
+              index === ENGINEERING_MINDSET.length - 1
+                ? 'md:col-span-2 lg:col-span-1'
+                : ''
+            }`}
           >
             <span className="mb-5 inline-flex rounded-xl bg-emerald-500/10 p-3 text-emerald-600 dark:text-emerald-400">
               <Code2 size={20} />

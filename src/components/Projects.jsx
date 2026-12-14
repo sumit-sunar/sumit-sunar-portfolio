@@ -7,7 +7,7 @@ export default function Projects() {
   return (
     <section
       id="projects"
-      className="mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-24"
+      className="mx-auto max-w-7xl px-4 py-14 sm:px-8 sm:py-24"
     >
       <SectionHeading
         eyebrow="Selected work"
@@ -22,14 +22,14 @@ export default function Projects() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.12 }}
             transition={{ delay: index * 0.06 }}
-            className={`rounded-2xl border bg-white p-6 dark:bg-[#0d1421] sm:p-8 ${
+            className={`rounded-2xl border bg-white p-5 dark:bg-[#0d1421] sm:p-8 ${
               project.featured
                 ? "border-emerald-500/30"
                 : "border-slate-200 dark:border-white/10"
             }`}
           >
-            <div className="flex flex-wrap items-start justify-between gap-4">
-              <div>
+            <div className="flex flex-col items-start justify-between gap-4 sm:flex-row">
+              <div className="min-w-0">
                 <p className="mb-2 font-mono text-xs uppercase tracking-wider text-emerald-600 dark:text-emerald-400">
                   {project.badge}
                 </p>
@@ -64,10 +64,10 @@ export default function Projects() {
               {project.highlights.map((highlight) => (
                 <li
                   key={highlight}
-                  className="flex gap-2 text-sm leading-6 text-slate-600 dark:text-slate-400"
+                  className="flex min-w-0 gap-2 text-sm leading-6 text-slate-600 dark:text-slate-400"
                 >
                   <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-500" />
-                  {highlight}
+                  <span className="wrap-break-word">{highlight}</span>
                 </li>
               ))}
             </ul>
@@ -80,7 +80,7 @@ export default function Projects() {
               </summary>
               <div className="mt-4 space-y-4 text-sm leading-6 text-slate-600 dark:text-slate-400">
                 <p>{project.architecture.overview}</p>
-                <div className="grid gap-3 md:grid-cols-3">
+                <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
                   {project.architecture.flow.map((step) => (
                     <div
                       key={step.layer}

@@ -21,46 +21,48 @@ export default function Hero() {
       className="relative isolate overflow-hidden bg-grid-pattern"
     >
       <div className="pointer-events-none absolute -right-36 -top-32 -z-10 h-96 w-96 rounded-full bg-emerald-500/10 blur-3xl" />
-      <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 pt-8 pb-16 sm:px-8 sm:pt-12 sm:pb-20 lg:min-h-[calc(100vh-4.25rem)] lg:grid-cols-[1.05fr_0.95fr] lg:gap-14 lg:pt-10 lg:pb-16">
+      <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 pt-6 pb-14 sm:gap-12 sm:px-8 sm:pt-12 sm:pb-20 lg:min-h-[calc(100vh-4.25rem)] lg:grid-cols-[1.05fr_0.95fr] lg:gap-14 lg:pt-10 lg:pb-16">
         <motion.div
           initial={{ opacity: 0, y: 18 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.55 }}
+          className="min-w-0"
         >
-          <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-emerald-500/20 bg-emerald-500/5 px-3.5 py-2 text-xs font-medium text-emerald-700 dark:text-emerald-300">
-            <span className="h-2 w-2 rounded-full bg-emerald-500" />
-            {PROFILE.availability}
+          <div className="mb-5 inline-flex max-w-full items-center gap-2 rounded-full border border-emerald-500/20 bg-emerald-500/5 px-3.5 py-2 text-xs font-medium leading-snug text-emerald-700 dark:text-emerald-300 sm:mb-6">
+            <span className="h-2 w-2 shrink-0 rounded-full bg-emerald-500" />
+            <span>{PROFILE.availability}</span>
           </div>
-          <p className="mb-3 font-mono text-sm text-slate-500 dark:text-slate-400">
+          <p className="mb-2.5 font-mono text-sm text-slate-500 dark:text-slate-400 sm:mb-3">
             Hello, I&apos;m
           </p>
-          <h1 className="text-5xl font-extrabold tracking-tight text-slate-950 dark:text-white sm:text-6xl lg:text-7xl">
+          <h1 className="text-4xl font-extrabold tracking-tight text-slate-950 dark:text-white sm:text-6xl lg:text-7xl">
             Sumit
             <span className="block bg-linear-to-r from-emerald-500 to-cyan-500 bg-clip-text text-transparent">
               Sunar.
             </span>
           </h1>
-          <p className="mt-5 text-xl font-semibold text-slate-700 dark:text-slate-200 sm:text-2xl">
+          <p className="mt-4 text-lg font-semibold text-slate-700 dark:text-slate-200 sm:mt-5 sm:text-xl md:text-2xl">
             {PROFILE.role}
           </p>
-          <p className="mt-5 max-w-xl leading-7 text-slate-600 dark:text-slate-400">
+          <p className="mt-4 max-w-xl text-sm leading-7 text-slate-600 dark:text-slate-400 sm:mt-5 sm:text-base">
             {PROFILE.summary}
           </p>
-          <div className="mt-6 flex items-center gap-2 text-sm text-slate-500 dark:text-slate-400">
-            <MapPin size={16} className="text-emerald-500" />
-            {PROFILE.location} <span aria-hidden="true">·</span>{" "}
-            {PROFILE.locationNote}
+          <div className="mt-5 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-slate-500 dark:text-slate-400 sm:mt-6">
+            <MapPin size={16} className="shrink-0 text-emerald-500" />
+            <span>{PROFILE.location}</span>
+            <span aria-hidden="true">·</span>
+            <span>{PROFILE.locationNote}</span>
           </div>
-          <div className="mt-8 flex flex-wrap items-center gap-3">
+          <div className="mt-7 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:flex-wrap sm:items-center">
             <a
               href="#projects"
-              className="inline-flex items-center gap-2 rounded-full bg-emerald-500 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-emerald-400"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-emerald-500 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-emerald-400 sm:w-auto"
             >
               View my work <ArrowDownRight size={17} />
             </a>
             <a
               href={`mailto:${PROFILE.email}`}
-              className="inline-flex items-center gap-2 rounded-full border border-slate-300 px-5 py-3 text-sm font-semibold text-slate-700 transition hover:border-emerald-500 hover:text-emerald-600 dark:border-white/15 dark:text-slate-200 dark:hover:text-emerald-300"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-slate-300 px-5 py-3 text-sm font-semibold text-slate-700 transition hover:border-emerald-500 hover:text-emerald-600 dark:border-white/15 dark:text-slate-200 dark:hover:text-emerald-300 sm:w-auto"
             >
               Get in touch <Mail size={16} />
             </a>
@@ -133,7 +135,7 @@ export default function Hero() {
               </button>
             ))}
           </div>
-          <pre className="h-[clamp(18rem,50vh,27rem)] overflow-y-auto overflow-x-hidden whitespace-pre-wrap wrap-break-word p-4 font-mono text-xs leading-[1.6] text-slate-700 dark:text-slate-300 sm:h-126 sm:p-5">
+          <pre className="h-[clamp(18rem,48vh,26rem)] overflow-y-auto overflow-x-hidden whitespace-pre-wrap wrap-break-word p-4 font-mono text-[11px] leading-[1.6] text-slate-700 dark:text-slate-300 sm:h-[clamp(24rem,62vh,31.5rem)] sm:p-5 sm:text-xs">
             <code>{activeTab.code}</code>
           </pre>
         </motion.div>

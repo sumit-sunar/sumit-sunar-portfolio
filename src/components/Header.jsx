@@ -19,7 +19,7 @@ export default function Header({ activeSection, theme, toggleTheme }) {
 
   return (
     <header className="sticky top-0 z-50 border-b border-slate-200/70 bg-white/85 backdrop-blur-xl dark:border-white/10 dark:bg-[#090d16]/85">
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-3.5 sm:px-8">
+      <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-8 sm:py-3.5">
         <a
           href="#home"
           className="font-mono text-sm font-bold tracking-tight text-slate-900 dark:text-white"
@@ -62,14 +62,18 @@ export default function Header({ activeSection, theme, toggleTheme }) {
       {menuOpen && (
         <nav
           aria-label="Mobile navigation"
-          className="border-t border-slate-200 px-5 py-3 dark:border-white/10 md:hidden"
+          className="border-t border-slate-200 px-4 py-3 dark:border-white/10 md:hidden"
         >
           {NAV_LINKS.map((link) => (
             <a
               key={link.id}
               href={`#${link.id}`}
               onClick={closeMenu}
-              className="block rounded-lg px-3 py-3 text-sm text-slate-700 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-white/5"
+              className={`block rounded-lg px-3 py-2.5 text-sm transition ${
+                activeSection === link.id
+                  ? 'bg-emerald-500/10 font-medium text-emerald-600 dark:text-emerald-400'
+                  : 'text-slate-700 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-white/5'
+              }`}
             >
               {link.label}
             </a>
