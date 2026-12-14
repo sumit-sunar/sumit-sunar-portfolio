@@ -1,8 +1,8 @@
 export const PROFILE = {
   name: 'Sumit Sunar',
   monogram: '<Sumit />',
-  role: 'React.js Developer | MERN Stack Intern',
-  availability: 'Available for React.js / MERN Stack Internships',
+  role: 'MERN Stack Developer | React.js & Node.js Developer',
+  availability: 'Open to MERN Stack / React.js Internships & Junior Roles',
   location: 'Pokhara, Nepal',
   locationNote: 'Open to Remote & On-site Internships',
   email: 'sunarsumit011@gmail.com',
@@ -15,13 +15,7 @@ export const PROFILE = {
     portfolio: 'https://sumit-sunar.com.np',
   },
   summary:
-    'Second-year BSc (Hons) Computing student with hands-on experience building responsive web applications and full-stack projects using React.js, JavaScript (ES6+), Node.js, Express.js, and MongoDB. Skilled in developing RESTful APIs, implementing JWT-based authentication, and managing application state using React Context API.',
-  heroHighlights: [
-    { label: 'Core Stack', value: 'MongoDB • Express • React • Node' },
-    { label: 'Auth & State', value: 'JWT • RBAC • Context API • Axios' },
-    { label: 'Cloud & Base', value: 'AWS Foundations • Pokhara, NP' },
-  ],
-  formspreeEndpoint: '',
+    'Second-year BSc (Hons) Computing student who builds and ships full-stack web applications across frontend, backend, and database layers. Recent work includes a MERN job portal built end-to-end with JWT authentication, role-based access control, and Mongoose data modeling, an e-commerce storefront powered by Redux Toolkit and React Router, and responsive analytics and recipe applications.',
 };
 
 export const NAV_LINKS = [
@@ -36,7 +30,6 @@ export const HERO_CODE_TABS = [
   {
     id: 'server',
     label: 'server.js',
-    language: 'javascript',
     code: `import express from 'express';
 import helmet from 'helmet';
 import cors from 'cors';
@@ -63,7 +56,6 @@ await connectDB(process.env.MONGO_URI);`,
   {
     id: 'auth',
     label: 'axiosClient.js',
-    language: 'javascript',
     code: `import axios from 'axios';
 
 const api = axios.create({
@@ -92,18 +84,17 @@ api.interceptors.response.use(
   {
     id: 'health',
     label: 'GET /api/health',
-    language: 'json',
     code: `{
   "status": "200 OK",
   "service": "sumit-mern-portfolio-api",
   "candidate": "Sumit Sunar",
-  "role": "React.js Developer | MERN Stack Intern",
+  "role": "MERN Stack Developer | React.js & Node.js Developer",
   "capabilities": {
-    "frontend": ["React.js", "Hooks", "Context API", "Tailwind CSS"],
+    "frontend": ["React.js", "Redux Toolkit", "Router v6", "Tailwind CSS"],
     "backend": ["Node.js", "Express.js", "REST APIs", "MongoDB"],
     "security": ["JWT", "RBAC", "Helmet", "CORS", "bcryptjs"]
   },
-  "availability": "Remote & On-site Internships"
+  "availability": "Internships & Junior Developer Roles"
 }`,
   },
 ];
@@ -121,14 +112,15 @@ export const SKILL_GROUPS = [
     filterKey: 'frontend',
     title: 'Frontend Engineering',
     subtitle: 'Component architecture, state management & responsive UI',
-    accent: 'sky',
     items: [
       'React.js',
-      'JavaScript (ES6+)',
-      'React Hooks',
+      'Redux Toolkit',
+      'React Router v6',
       'Context API',
-      'React Router',
+      'React Hooks',
+      'JavaScript (ES6+)',
       'Tailwind CSS',
+      'Recharts',
       'HTML5',
       'CSS3',
       'Responsive Web Design',
@@ -138,13 +130,12 @@ export const SKILL_GROUPS = [
     id: 'backend',
     filterKey: 'backend',
     title: 'Backend & Databases',
-    subtitle: 'RESTful services, schema design & relational/NoSQL storage',
-    accent: 'emerald',
+    subtitle: 'RESTful services, middleware architecture & relational/NoSQL storage',
     items: [
       'Node.js',
       'Express.js',
-      'RESTful APIs',
-      'Middleware',
+      'RESTful API Design',
+      'Middleware Architecture',
       'MongoDB',
       'Mongoose',
       'SQL',
@@ -156,15 +147,19 @@ export const SKILL_GROUPS = [
     filterKey: 'security-tools',
     title: 'Auth & Security',
     subtitle: 'Token-based authentication & Express hardening',
-    accent: 'amber',
-    items: ['JWT', 'bcryptjs', 'Password Hashing', 'Helmet', 'CORS'],
+    items: [
+      'JWT',
+      'bcryptjs',
+      'Role-Based Access Control (RBAC)',
+      'Helmet',
+      'CORS',
+    ],
   },
   {
     id: 'tools',
     filterKey: 'security-tools',
     title: 'Tools & Cloud',
     subtitle: 'Version control, API verification, bundling & AWS basics',
-    accent: 'violet',
     items: [
       'Git',
       'GitHub',
@@ -183,15 +178,15 @@ export const PROJECTS = [
   {
     id: 'jobconnect',
     featured: true,
-    badge: 'Flagship MERN Stack Project',
-    title: 'JobConnect — Full-Stack MERN Web Application',
+    badge: 'Flagship MERN Stack Project · Solo Developer',
+    title: 'JobConnect — Full-Stack MERN Job Portal',
     tagline:
-      'Role-based job portal with debounced search, JWT session lifecycle, and Mongoose text indexing.',
+      'Built end-to-end solo: role-based job portal with debounced search, pagination, JWT session lifecycle, and Mongoose text indexing.',
     repoUrl: 'https://github.com/sumit-sunar/jobconnect-mern',
     stack: [
-      'React.js',
+      'React 18',
       'Vite',
-      'React Router',
+      'React Router v6',
       'Context API',
       'Tailwind CSS',
       'Axios',
@@ -202,11 +197,11 @@ export const PROJECTS = [
       'JWT',
     ],
     highlights: [
-      'Debounced job search & server-backed pagination for fast query performance',
-      'Role-based access control (RBAC) separating Candidate and Recruiter workflows',
-      'Global Auth Context with automatic JWT injection & 401 session recovery via Axios interceptors',
-      'Mongoose text indexing & compound uniqueness constraints preventing duplicate applications',
-      'API hardening with Helmet headers, strict CORS policy, and bcryptjs password hashing',
+      'Debounced job search, pagination, and role-aware job application flows',
+      'Express REST API (/api/auth, /api/jobs, /api/applications) with Mongoose text search indexing',
+      'Compound uniqueness constraints preventing duplicate candidate applications',
+      'JWT authentication, bcryptjs password hashing, Helmet/CORS headers, and RBAC routes',
+      'React Context API session state and Axios interceptors for automatic token injection & 401 recovery',
     ],
     architecture: {
       overview:
@@ -228,41 +223,62 @@ export const PROJECTS = [
             'Compound unique index on (jobId, applicantId) prevents duplicate job applications at the database level; text indexes accelerate keyword filtering.',
         },
       ],
-      decisions: [
+    },
+  },
+  {
+    id: 'mini-product-store',
+    featured: false,
+    badge: 'E-Commerce Web Application · Solo Developer',
+    title: 'Mini Product Store — E-Commerce Web Application',
+    tagline:
+      'E-commerce storefront powered by Redux Toolkit, React Router v6, URL-synced filtering, and memoized rendering.',
+    repoUrl: 'https://github.com/sumit-sunar/mini-product-store',
+    stack: [
+      'React.js',
+      'Redux Toolkit',
+      'React Router v6',
+      'JavaScript (ES6+)',
+      'REST APIs',
+      'CSS3',
+    ],
+    highlights: [
+      'Global product and cart state with Redux Toolkit (createAsyncThunk) fetching from Fake Store API',
+      'Resilient UX with local fallback catalog data, skeleton loaders, and error handling',
+      'Dynamic product detail routes (/products/:id) and URL-synced search & category filtering (useSearchParams)',
+      'Full cart checkout flows with memoized rendering via React.memo, useMemo, and useCallback',
+    ],
+    architecture: {
+      overview:
+        'Mini Product Store centralizes catalog and cart state in Redux Toolkit slices while keeping search and category filters synchronized with browser URL query parameters.',
+      flow: [
         {
-          title: 'Axios Interceptors for Auth Lifecycle',
-          description:
-            'Centralized Bearer token attachment and global 401 response handling keep components clean and eliminate duplicated auth headers across API calls.',
+          layer: 'State Management (Redux Toolkit)',
+          detail:
+            'Async thunks (createAsyncThunk) load catalog items from Fake Store API with automatic fallback to local mock data when offline or rate-limited.',
         },
         {
-          title: 'Database-Level Uniqueness Constraints',
-          description:
-            'Rather than relying only on UI disabled states, Mongoose compound indexes guarantee one application per candidate per job even under concurrent requests.',
+          layer: 'Routing & URL Sync',
+          detail:
+            'React Router v6 powers dynamic /products/:id pages and syncs category/search filters via useSearchParams for shareable filter states.',
         },
         {
-          title: 'Defense-in-Depth Security',
-          description:
-            'Passwords are salted and hashed with bcryptjs prior to persistence, paired with Helmet HTTP headers and environment-scoped CORS.',
+          layer: 'Performance Optimization',
+          detail:
+            'Product cards and derived cart totals use React.memo, useMemo, and useCallback to avoid unnecessary re-renders during cart updates.',
         },
-      ],
-      endpoints: [
-        'POST /api/auth/register & /api/auth/login — bcryptjs hashing + JWT issue',
-        'GET /api/jobs?search=&page=&limit= — text-indexed search & pagination',
-        'POST /api/jobs — Recruiter RBAC protected route',
-        'POST /api/applications/:jobId — Candidate RBAC + unique constraint check',
       ],
     },
   },
   {
     id: 'admin-dashboard',
     featured: false,
-    badge: 'Frontend Analytics UI',
-    title: 'Admin Panel Dashboard — Frontend Web Application',
+    badge: 'Analytics Web Interface · Solo Developer',
+    title: 'Admin Panel Dashboard — Analytics Web Interface',
     tagline:
       'Interactive operations dashboard with Recharts visualizations, KPI tracking, and persisted theming.',
     repoUrl: 'https://github.com/sumit-sunar/admin-panal-dashboard-',
     stack: [
-      'React.js',
+      'React 19',
       'Vite',
       'Tailwind CSS',
       'Recharts',
@@ -270,9 +286,10 @@ export const PROJECTS = [
       'JavaScript (ES6+)',
     ],
     highlights: [
-      'Client-side analytics KPI cards tracking revenue, active users, orders, and page views',
-      'Interactive Recharts visualizations with responsive containers and custom tooltips',
-      'Recent orders data table, activity feed, collapsible sidebar, and persisted light/dark theme',
+      'Client-side KPI summary cards tracking revenue, active users, orders, and page views',
+      'Interactive Recharts revenue and sales visualizations with responsive containers',
+      'Recent orders data table, activity feed, and collapsible sidebar navigation layout',
+      'Persistent light/dark theme switching saved in browser localStorage',
     ],
     architecture: {
       overview:
@@ -294,30 +311,15 @@ export const PROJECTS = [
             'Light/dark preference syncs with localStorage and root class tokens so charts, tables, and surfaces remain legible in both modes.',
         },
       ],
-      decisions: [
-        {
-          title: 'Composable Widget Architecture',
-          description:
-            'KPI summary cards, order tables, and activity feeds accept structured props so mock data can be swapped for REST endpoints seamlessly.',
-        },
-        {
-          title: 'Zero-Jank Responsive Sidebar',
-          description:
-            'State-driven sidebar collapse keeps main workspace width flexible on laptops and smaller viewports.',
-        },
-      ],
-      endpoints: [
-        'Structured client-side datasets for KPI metrics, revenue series, orders, and activity logs',
-      ],
     },
   },
   {
     id: 'food-recipe-app',
     featured: false,
-    badge: 'API-Driven React App',
+    badge: 'API-Driven React App · Solo Developer',
     title: 'Food Recipe App — Frontend Web Application',
     tagline:
-      'Asynchronous recipe discovery app parsing live REST API responses into clean preparation guides.',
+      'Responsive recipe discovery web app integrating external REST APIs via async/await to dynamically render meal ingredients and preparation instructions.',
     repoUrl: 'https://github.com/sumit-sunar/food-recipe.app',
     stack: ['React.js', 'JavaScript (ES6+)', 'REST APIs', 'HTML5', 'CSS3'],
     highlights: [
@@ -345,21 +347,6 @@ export const PROJECTS = [
             'Card grid and recipe detail view prioritize typography hierarchy and touch-friendly controls.',
         },
       ],
-      decisions: [
-        {
-          title: 'Resilient UI States',
-          description:
-            'Explicit loading skeletons, empty-search feedback, and error handling prevent blank screens during network latency.',
-        },
-        {
-          title: 'Clean Component Separation',
-          description:
-            'Search bar, recipe cards, and detailed instruction views are isolated into focused components.',
-        },
-      ],
-      endpoints: [
-        'External Recipe REST API — query by dish name/keyword and fetch detailed meal instructions',
-      ],
     },
   },
 ];
@@ -367,10 +354,11 @@ export const PROJECTS = [
 export const EDUCATION = [
   {
     id: 'bsc-computing',
-    period: '2024 — Expected 2028',
-    status: '2nd Year Undergraduate',
+    period: '2025 — Expected 2028',
+    status: 'Second Year Undergraduate · Expected Graduation: 2028',
     title: 'BSc (Hons) Computing',
-    institution: 'Informatics College Pokhara, Nepal',
+    institution:
+      'Informatics College Pokhara · Awarded by London Metropolitan University, UK',
     description:
       'Building strong foundations in software engineering, database systems, computer networks, and full-stack web application development.',
     tags: ['Software Engineering', 'Databases & SQL', 'Web Architecture'],

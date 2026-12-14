@@ -1,20 +1,27 @@
 # Sumit Sunar Portfolio
 
-This is the personal portfolio website for Sumit Sunar, a front-end developer based in Nepal. The site showcases his skills, projects, and contact information with a clean responsive design and SEO-friendly metadata.
+Personal portfolio website for **Sumit Sunar** — MERN Stack Developer | React.js & Node.js Developer based in Pokhara, Nepal.
 
-## Project structure
+Built with **React 19**, **Vite**, **Tailwind CSS v4**, **Framer Motion**, and **Lucide React**, featuring light/dark theme persistence, interactive code snippets, filterable skills, expandable project architecture details, and direct PDF resume viewing.
 
-- `index.html` – main portfolio page and SEO metadata
-- `assets/css/styles.css` – styling and responsive layout
-- `assets/js/main.js` – navigation, dark mode, contact form, and animations
-- `assets/img/` – images and icons used in the portfolio
+## Project Structure
 
-## Run locally
+- `index.html` — entry HTML, SEO/Open Graph metadata, JSON-LD structured data, and favicon links
+- `src/data/portfolioData.js` — centralized profile, skills, projects, education, and language data
+- `src/components/` — modular UI sections (`Header`, `Hero`, `About`, `Skills`, `Projects`, `Education`, `Contact`, `SectionHeading`)
+- `src/hooks/` — `useTheme` and `useActiveSection` hooks
+- `public/` — static assets (`Sumit-Sunar-Resume.pdf`, `assets/img/favicon.png`, `assets/img/sumit.webp`, `robots.txt`, `sitemap.xml`)
 
-Open `index.html` in a browser, or serve the folder with a simple local server such as:
+## Run Locally
 
 ```bash
-python -m http.server 8000
+npm install
+npm run dev
 ```
 
-Then visit `http://localhost:8000`.
+## Production Build
+
+```bash
+npm run build
+npm run preview
+```
