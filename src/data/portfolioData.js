@@ -1,8 +1,8 @@
 export const PROFILE = {
   name: 'Sumit Sunar',
   monogram: '<Sumit />',
-  role: 'MERN Stack Developer | React.js & Node.js Developer',
-  availability: 'Open to MERN Stack / React.js Internships & Junior Roles',
+  role: 'Front-End Developer | React.js Developer',
+  availability: 'Open to Front-End / React.js Internships & Junior Roles',
   location: 'Pokhara, Nepal',
   locationNote: 'Open to Remote & On-site Internships',
   email: 'sunarsumit011@gmail.com',
@@ -15,7 +15,7 @@ export const PROFILE = {
     portfolio: 'https://sumit-sunar.com.np',
   },
   summary:
-    'Second-year BSc (Hons) Computing student who builds and ships full-stack web applications across frontend, backend, and database layers. Recent work includes a MERN job portal built end-to-end with JWT authentication, role-based access control, and Mongoose data modeling, an e-commerce storefront powered by Redux Toolkit and React Router, and responsive analytics and recipe applications.',
+    'Front-end developer based in Pokhara, Nepal, who builds responsive and accessible web experiences with React.js, JavaScript, HTML, CSS, and Tailwind CSS. Recent work includes Redux Toolkit e-commerce interfaces, a MERN job portal with JWT authentication and role-based access control, and responsive analytics and recipe applications.',
 };
 
 export const NAV_LINKS = [
@@ -88,7 +88,7 @@ api.interceptors.response.use(
   "status": "200 OK",
   "service": "sumit-mern-portfolio-api",
   "candidate": "Sumit Sunar",
-  "role": "MERN Stack Developer | React.js & Node.js Developer",
+  "role": "Front-End Developer | React.js Developer",
   "capabilities": {
     "frontend": ["React.js", "Redux Toolkit", "Router v6", "Tailwind CSS"],
     "backend": ["Node.js", "Express.js", "REST APIs", "MongoDB"],

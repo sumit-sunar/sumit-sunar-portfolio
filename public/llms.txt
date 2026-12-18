@@ -1,10 +1,10 @@
 # Sumit Sunar
 
-> MERN Stack Developer | React.js & Node.js Developer based in Pokhara, Nepal. Second-year BSc (Hons) Computing student building full-stack MERN applications, RESTful APIs, and responsive React interfaces. Open to MERN Stack / React.js internships and junior developer roles.
+> Front-end developer in Pokhara, Nepal, building responsive and accessible web experiences with React.js, JavaScript, HTML, CSS, Tailwind CSS, and Redux Toolkit. Also experienced in MERN Stack development, RESTful APIs, Node.js, and MongoDB. Open to front-end, React.js, MERN Stack, internship, and junior developer opportunities.
 
 ## Quick Facts
 - **Name:** Sumit Sunar
-- **Role:** MERN Stack Developer | React.js & Node.js Developer
+- **Role:** Front-End Developer | React.js Developer
 - **Location:** Pokhara, Nepal (Open to Remote & On-site roles)
 - **Email:** sunarsumit011@gmail.com
 - **Phone:** +977 9702136105
